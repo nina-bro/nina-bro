@@ -1,4 +1,5 @@
 **Digital Humanities Researcher** @ [University of Applied Sciences Erfurt](https://ai.fh-erfurt.de/neovesky) & [University of Erfurt](https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/historisches-seminar/professuren/dh/team/nina-brolich-msc)
+
 Working at the intersection of computer science, linguistics, and history, I use machine learning and computational techniques to unlock new perspectives for humanities research. 
 
 🔬 **Research Interests:**  
