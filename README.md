@@ -5,7 +5,7 @@ See my works on [ORCID](https://orcid.org/0009-0006-9799-8699)
 
 🎓 **Education:**  
 - M.Sc. in Computer Science @ [Friedrich-Alexander-University Erlangen-Nürnberg](https://www.fau.de/) & [University of Strathclyde, Glasgow](https://www.strath.ac.uk/)
-- B.Sc. in Computer Science @ [Friedrich-Alexander-University Erlangen-Nürnberg](https://www.fau.de/) & [Universita' degli Studi di Salerno]([https://www.strath.ac.uk/](https://www.unisa.it/)
+- B.Sc. in Computer Science @ [Friedrich-Alexander-University Erlangen-Nürnberg](https://www.fau.de/) & [Universita' degli Studi di Salerno](https://www.unisa.it/)
 - B.A. in German Language and Literature/Digital Humanities and Social Sciences @ [Friedrich-Alexander-University Erlangen-Nürnberg](https://www.fau.de/)
 
 
