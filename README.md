@@ -1,4 +1,4 @@
-**Digital Humanities Researcher** @ [University of Applied Sciences Erfurt](https://www.fh-erfurt.de/brolich-nina) & [University of Erfurt](https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/historisches-seminar/professuren/dh/team/nina-brolich-msc) [[GitHub](https://github.com/dh-erfurt)]
+**Digital Humanities Researcher** @ [University of Applied Sciences Erfurt](https://www.fh-erfurt.de/brolich-nina) & [University of Erfurt](https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/historisches-seminar/professuren/digital-humanities-hybride-bildungs-und-kommunikationsraeume/team/nina-brolich-msc) [[GitHub](https://github.com/dh-erfurt)]
 
 Working at the intersection of computer science, linguistics, and history, I use machine learning and computational techniques to unlock new perspectives for humanities research. 
 
