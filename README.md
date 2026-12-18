@@ -3,9 +3,11 @@
 Working at the intersection of computer science, linguistics, and history, I use machine learning and computational techniques to unlock new perspectives for humanities research. 
 
 🔬 **Research Interests:**  
-- interdisciplinary digital editions
-- computational linguistics
-- application of machine learning methods in humanities research
+- Computer-assisted dialectology: automatic speech and handwriting recognition (ASR, HTR) for historical language variation data
+- Machine learning in the humanities
+- Emotion and sentiment analysis of personal accounts
+- AI-generated historical narratives and their reception on social media
+- Digital editions, corpora and research data
 
 📚 **Publications:**  
 See my works on [ORCID](https://orcid.org/0009-0006-9799-8699)  
